@@ -128,8 +128,8 @@ SIBOL is a comprehensive IoT agricultural monitoring platform that provides real
 
 ### Prerequisites
 
-- Node.js (v16 or higher) Download [here](https://nodejs.org/en/download)
-- npm or yarn package manager
+- Node.js (v16 or higher). Download [here](https://nodejs.org/en/download)
+- npm or yarn package manager (automatically achieved after installing Node, ensuring the option to `"Add to PATH"` is checked during installation)
 - Modern web browser (Chrome, Firefox, Safari, Edge)
 
 ### Installation
