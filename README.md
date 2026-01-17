@@ -135,11 +135,17 @@ SIBOL is a comprehensive IoT agricultural monitoring platform that provides real
 ### Installation
 
 1. **Clone or download the repository**
-   ```bash
-   cd sibol-monitoring
-   ```
+   (simply click [here](https://github.com/elfinix/comms-khristoff-sibol-dashboard/archive/refs/heads/master.zip)) 
 
-2. **Install dependencies**
+2. **Unzip the .zip file**.
+
+3. **Open the unzipped file's folder in VS Code.**
+
+5. **Open a terminal in VS Code. Then, install dependencies by typing**
+   ```bash
+   cd comms-khristoff-sibol-dashboard
+   ```
+   
    ```bash
    npm install
    ```
@@ -148,7 +154,7 @@ SIBOL is a comprehensive IoT agricultural monitoring platform that provides real
 
 ### Local Development (Same Computer)
 
-Run the development server:
+Run the development server. Type the following on the same terminal:
 
 ```bash
 npm run dev
